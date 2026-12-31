@@ -1,0 +1,57 @@
+20220715.003742.02.ucomp.1074.l0.fts,1,1,11,sci,shifted frame test 1 and test2, 1053,99,1292
+20220715.004026.28.ucomp.1079.l0.fts, 0,0,20, sci, anomalous number of pos/neg values under occulter, 43472,0,217319,  pos and neg outliers, 0,43472
+20220715.004026.28.ucomp.1079.l0.fts, 1,0,20, sci, anomalous number of pos/neg values under occulter, 57564,0,217492,  pos and neg outliers, 0,57564
+20220715.004026.28.ucomp.1079.l0.fts, 2,0,20, sci, anomalous number of pos/neg values under occulter, 59419,0,217561,  pos and neg outliers, 0,59419
+20220715.004026.28.ucomp.1079.l0.fts, 3,0,20, sci, anomalous number of pos/neg values under occulter, 59720,0,217557,  pos and neg outliers, 0,59720
+20220715.004026.28.ucomp.1079.l0.fts, 0,1,20, sci, anomalous number of pos/neg values under occulter, 38317,0,216374,  pos and neg outliers, 0,38317
+20220715.004026.28.ucomp.1079.l0.fts, 1,1,20, sci, anomalous number of pos/neg values under occulter, 49626,0,216804,  pos and neg outliers, 0,49626
+20220715.004026.28.ucomp.1079.l0.fts, 2,1,20, sci, anomalous number of pos/neg values under occulter, 51617,0,216895,  pos and neg outliers, 0,51617
+20220715.004026.28.ucomp.1079.l0.fts, 3,1,20, sci, anomalous number of pos/neg values under occulter, 51562,0,216872,  pos and neg outliers, 0,51562
+20220715.011330.48.ucomp.789.l0.fts, 0,0,11, sci, anomalous number of pos/neg values under occulter, 160796,221288,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 1,0,11, sci, anomalous number of pos/neg values under occulter, 160796,221979,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 2,0,11, sci, anomalous number of pos/neg values under occulter, 160796,222874,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 3,0,11, sci, anomalous number of pos/neg values under occulter, 160796,224006,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 0,1,11, sci, anomalous number of pos/neg values under occulter, 160785,228369,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 1,1,11, sci, anomalous number of pos/neg values under occulter, 160785,229857,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 2,1,11, sci, anomalous number of pos/neg values under occulter, 160785,231260,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 3,1,11, sci, anomalous number of pos/neg values under occulter, 160785,232882,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 0,0,12, sci, anomalous number of pos/neg values under occulter, 160796,222248,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 1,0,12, sci, anomalous number of pos/neg values under occulter, 160796,221612,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 2,0,12, sci, anomalous number of pos/neg values under occulter, 160796,221841,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 3,0,12, sci, anomalous number of pos/neg values under occulter, 160796,221734,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 0,1,12, sci, anomalous number of pos/neg values under occulter, 160785,231859,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 1,1,12, sci, anomalous number of pos/neg values under occulter, 160785,230963,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 2,1,12, sci, anomalous number of pos/neg values under occulter, 160785,230953,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 3,1,12, sci, anomalous number of pos/neg values under occulter, 160785,230915,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 0,0,13, sci, saturation / nonlineariy,44286
+20220715.011330.48.ucomp.789.l0.fts, 0,0,13, sci, anomalous number of pos/neg values under occulter, 160797,256034,0,  pos and neg outliers, 160797,0
+20220715.011330.48.ucomp.789.l0.fts, 1,0,13, sci, saturation / nonlineariy,46837
+20220715.011330.48.ucomp.789.l0.fts, 1,0,13, sci, anomalous number of pos/neg values under occulter, 160797,256303,0,  pos and neg outliers, 160797,0
+20220715.011330.48.ucomp.789.l0.fts, 2,0,13, sci, saturation / nonlineariy,43688
+20220715.011330.48.ucomp.789.l0.fts, 2,0,13, sci, anomalous number of pos/neg values under occulter, 160797,256349,0,  pos and neg outliers, 160797,0
+20220715.011330.48.ucomp.789.l0.fts, 3,0,13, sci, saturation / nonlineariy,39033
+20220715.011330.48.ucomp.789.l0.fts, 3,0,13, sci, anomalous number of pos/neg values under occulter, 160796,256262,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 0,1,13, sci, saturation / nonlineariy,13475
+20220715.011330.48.ucomp.789.l0.fts, 0,1,13, sci, anomalous number of pos/neg values under occulter, 160785,248998,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 1,1,13, sci, saturation / nonlineariy,13413
+20220715.011330.48.ucomp.789.l0.fts, 1,1,13, sci, anomalous number of pos/neg values under occulter, 160785,249615,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 2,1,13, sci, saturation / nonlineariy,12615
+20220715.011330.48.ucomp.789.l0.fts, 2,1,13, sci, anomalous number of pos/neg values under occulter, 160785,249622,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 3,1,13, sci, saturation / nonlineariy,11290
+20220715.011330.48.ucomp.789.l0.fts, 3,1,13, sci, anomalous number of pos/neg values under occulter, 160785,249214,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 0,0,14, sci, anomalous number of pos/neg values under occulter, 160796,249296,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 1,0,14, sci, anomalous number of pos/neg values under occulter, 160796,248320,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 2,0,14, sci, anomalous number of pos/neg values under occulter, 160796,248060,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 3,0,14, sci, anomalous number of pos/neg values under occulter, 160796,247383,0,  pos and neg outliers, 160796,0
+20220715.011330.48.ucomp.789.l0.fts, 0,1,14, sci, anomalous number of pos/neg values under occulter, 160785,234482,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 1,1,14, sci, anomalous number of pos/neg values under occulter, 160785,233890,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 2,1,14, sci, anomalous number of pos/neg values under occulter, 160785,233659,0,  pos and neg outliers, 160785,0
+20220715.011330.48.ucomp.789.l0.fts, 3,1,14, sci, anomalous number of pos/neg values under occulter, 160785,233132,0,  pos and neg outliers, 160785,0
+20220715.013239.74.ucomp.1079.l0.fts, 0,0,10, sci, anomalous number of pos/neg values under occulter, 159160,219610,0,  pos and neg outliers, 159160,0
+20220715.013239.74.ucomp.1079.l0.fts, 1,0,10, sci, anomalous number of pos/neg values under occulter, 158425,219694,0,  pos and neg outliers, 158425,0
+20220715.013239.74.ucomp.1079.l0.fts, 2,0,10, sci, anomalous number of pos/neg values under occulter, 157983,219564,0,  pos and neg outliers, 157983,0
+20220715.013239.74.ucomp.1079.l0.fts, 3,0,10, sci, anomalous number of pos/neg values under occulter, 157376,219209,0,  pos and neg outliers, 157376,0
+20220715.013239.74.ucomp.1079.l0.fts, 0,1,10, sci, anomalous number of pos/neg values under occulter, 160302,220996,0,  pos and neg outliers, 160302,0
+20220715.013239.74.ucomp.1079.l0.fts, 1,1,10, sci, anomalous number of pos/neg values under occulter, 160348,221114,0,  pos and neg outliers, 160348,0
+20220715.013239.74.ucomp.1079.l0.fts, 2,1,10, sci, anomalous number of pos/neg values under occulter, 160229,221021,0,  pos and neg outliers, 160229,0
+20220715.013239.74.ucomp.1079.l0.fts, 3,1,10, sci, anomalous number of pos/neg values under occulter, 159835,220812,0,  pos and neg outliers, 159835,0
